@@ -64,3 +64,28 @@ To display and manage reports, follow these steps:
     The **[!UICONTROL View by]** options allow filtering on URLs, Labels, or Categories.
 
     ![View by options for filtering URLs, Labels, or Categories](assets/manage_delivery_report_5.png){zoomable="yes"}
+
+>[!CONTEXTUALHELP]
+>id="acw_delivery_reporting_line_deliveries_overview"
+>title="LINE delivery overview"
+>abstract="View messages to deliver, delivered messages, and delivery errors for your LINE delivery."
+
+>[!CONTEXTUALHELP]
+>id="acw_delivery_reporting_line_targeted_population"
+>title="LINE targeted population"
+>abstract="The **Targeted population** graph and table display data relative to your LINE audience: messages to deliver and exclusions."
+
+>[!CONTEXTUALHELP]
+>id="acw_delivery_reporting_line_overall_stats"
+>title="LINE overall statistics"
+>abstract="The **Overall statistics** report presents data for the sent LINE messages: success and errors."
+
+>[!CONTEXTUALHELP]
+>id="acw_delivery_reporting_line_exclusions"
+>title="LINE exclusions"
+>abstract="The **Exclusions** graph and table display the reasons that prevented excluded profiles from receiving the LINE message."
+
+>[!CONTEXTUALHELP]
+>id="acw_delivery_reporting_throughput_line"
+>title="LINE delivery throughput"
+>abstract="The **Delivery throughput** report presents the delivery speed of your LINE messages within a specified timeframe."
