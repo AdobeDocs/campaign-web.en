@@ -81,12 +81,12 @@ Use the provided links to browse the Campaign v8 (client console) documentation 
 
 ## Communication channels {#channels-capabilities}
 
-With the Campaign Web user interface, you can create, design, and send **email**, **SMS**, **push notifications**, **direct mail**, and measure their impact using various dedicated reports, as detailed [in this section](../msg/gs-messages.md). However, the following channels are currently **not** available: in-app, LINE, Call center/Custom channel, Social marketing with X (Twitter).
+With the Campaign Web user interface, you can create, design, and send **email**, **SMS**, **push notifications**, **direct mail**, **LINE** messages, **call center** deliveries, and **custom channel** deliveries, and measure their impact using various dedicated reports, as detailed [in this section](../msg/gs-messages.md). However, the following channels are currently **not** available: in-app, Social marketing with X (Twitter).
 
-Use the provided links to browse the Campaign v8 (client console) documentation and learn more about these channels.
+Some channel capabilities are only available in the client console:
 
-* **LINE messaging**. LINE is an application for free instant messaging, voice, and video calls, available on all mobile devices and on PC. Adobe Campaign allows you to send LINE messages from the client console only. [Learn more](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/line.html){target="_blank"}
-* **Call center and Custom channels**. Call center and other custom channels can be implemented in your Campaign environment. These channels can only be available in the client console. [Learn more in Campaign Classic v7 documentation](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/communication-channels.html#other-channels){target="_blank"}
+* **Call center reporting**. Reports are not available in the Web UI for the call center channel. Use the client console to access them. [Learn more](../call-center/gs-call-center.md)
+* **Custom channel configuration**. You create deliveries for custom channels in the Web UI, but you configure the custom channel itself in the client console. [Learn more](../call-center/gs-custom-channel.md)
 * **Social marketing** with X (Twitter). You interact with your customers via X (Twitter) by posting messages and sending direct messages. This capability, coming with the Social Marketing add-on, is only available from the client console. [Learn more](https://experienceleague.adobe.com/docs/campaign/campaign-v8/connect/ac-tw.html){target="_blank"}
 
 ## Landing pages and web applications {#Webapps-capabilities}

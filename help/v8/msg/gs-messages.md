@@ -17,11 +17,11 @@ feature_v2:
 ---
 # Get started with messages{#gs-messages}
 
-With Adobe Campaign, you can send cross-channel campaigns, including emails, SMS, push notifications, [WhatsApp](../whatsapp/get-started-whatsapp.md), and direct mail, and measure their impact using various dedicated reports.
+With Adobe Campaign, you can send cross-channel campaigns, including emails, SMS, push notifications, and direct mail, and measure their impact using various dedicated reports.
 
 These messages are designed and sent through deliveries, and can be personalized for each recipient. These deliveries can be standalone or included in workflows in the context of a marketing campaign. Learn how to create and manage deliveries in Adobe Campaign in [this section](gs-deliveries.md).
 
-Adobe Campaign v8 includes the following delivery channels: email, SMS, push notification, and direct mail. Other channels, such as in-app messaging or social marketing with X (Twitter), are not yet supported.
+Adobe Campaign v8 includes the following delivery channels: email, SMS, push notification, direct mail, LINE, call center, and custom channels. Other channels, such as in-app messaging or social marketing with X (Twitter), are not yet supported.
 
 Browse the sections below to learn how to create and send messages.
 
