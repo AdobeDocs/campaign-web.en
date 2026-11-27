@@ -78,33 +78,29 @@ You can use Coworker with Adobe Campaign v8 in two ways:
 
 For both options, you work with the Campaign v8 instance you are connected to.
 
-+++**Open Coworker from Campaign Web**
+### Open Coworker from Campaign Web {#access-campaign-web}
 
 1. In Campaign Web, click the **[!UICONTROL Ask Coworker]** icon in the top bar.
 
-   ![](assets/do-not-localize/coworker-ask-icon.png){width="100%"}
+   ![](assets/coworker-ask-icon.png){width="100%"}
 
 1. The **[!UICONTROL Ask Coworker]** panel opens on the right side of your screen. Select one of the suggested prompts, or enter your own request in the **[!UICONTROL Ask Coworker anything]** field.
 
-   ![](assets/do-not-localize/coworker-side-panel.png){width="100%"}
+   ![](assets/coworker-side-panel.png){width="100%"}
 
 The suggested prompts depend on the page you are on. See [Suggested prompts](#suggested-prompts).
 
-+++
-
-+++**Open the Coworker application**
+### Open the Coworker application {#access-coworker-app}
 
 1. Sign in to Adobe CX Enterprise with your Adobe ID.
 
 1. In the **[!UICONTROL Quick access]** section, click **[!UICONTROL Coworker]**.
 
-   ![](assets/do-not-localize/coworker-quick-access.png){width="100%"}
+   ![](assets/coworker-quick-access.png){width="100%"}
 
 1. Select one of the suggested prompts, or enter your own request in the **[!UICONTROL Ask Coworker anything]** field.
 
-   ![](assets/do-not-localize/coworker-app.png){width="100%"}
-
-+++
+   ![](assets/coworker-app.png){width="100%"}
 
 ### Compare the two options {#compare-access}
 
