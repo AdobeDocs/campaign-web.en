@@ -17,6 +17,10 @@ product_v2:
 
 This page lists all the documentation updates for Adobe Campaign Web.
 
+## November 2026 {#november-2026}
+
+* Added a note on disabled activities: you can't start a workflow if an enabled activity needs data from a disabled activity. Pause the activity instead. [Read more](../workflows/orchestrate-activities.md#manage)
+
 ## June 2026 {#june-2026}
 
 * Added a note on encoding requirements for Direct Mail deliveries targeting CJK languages (Japanese, Korean, Simplified Chinese, Traditional Chinese). The default Latin-1 (1252) encoding cannot represent CJK characters, resulting in an empty file preview. Users must select UTF-8 (65001) in the Extraction format settings. [Read more](../direct-mail/content-direct-mail.md)

@@ -20,6 +20,8 @@ Once you create your workflow and design the tasks to perform in the canvas, you
 
 To start the workflow, navigate to the **[!UICONTROL Workflows]** menu or the associated campaign, and click the **[!UICONTROL Start]** button in the upper-right corner of the canvas.
 
+The workflow can't start if an enabled activity needs data from a disabled activity. [Learn more](orchestrate-activities.md#manage)
+
 Once the workflow is running, each activity in the canvas executes sequentially until the end of the workflow is reached.
 
 You can track the progress of targeted profiles in real time using a visual flow. This allows you to quickly identify the status of each activity and the number of profiles transitioning between them.
