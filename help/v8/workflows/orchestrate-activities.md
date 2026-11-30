@@ -71,6 +71,10 @@ You can:
 * Access the activity's **Execution options**.
 * Access the activity's **Logs and tasks**.
 
+>[!NOTE]
+>
+>A disabled activity produces no data, so you can't start the workflow if an enabled activity needs this data, even with other activities in between. To stop the workflow at an activity, pause the activity instead.
+
 Several **Targeting** activities, such as **Combine** or **Deduplication**, allow you to process the remaining population and include it in an additional outbound transition. For example, if you're using a **Split** activity, the complement consists of the population that did not match any of the previously defined subsets. To use this capability, activate the **Generate complement** option.
 
 ![Split activity with complement option](assets/workflow-split-complement.png) 
