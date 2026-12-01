@@ -5,6 +5,7 @@ feature: Overview
 role: User
 level: Beginner
 mini-toc-levels: 2
+hide: true
 exl-id: e2a28ef3-b673-40db-b554-386f112d2d01
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
