@@ -30,6 +30,7 @@ nudge: true
   + [Select attributes & add them to favorites](get-started/attributes.md)
   + [Permissions](get-started/permissions.md)
   + [Campaign Web and Client console](get-started/capability-matrix.md)
+  + [Work with AI](get-started/ai-features.md)
   + [From Campaign Standard to v8](rn/acs-migration.md)
   + {hide-from-toc} [AI-powered contextual help](get-started/using-ai.md)
   + [FAQ](get-started/faq.md)
