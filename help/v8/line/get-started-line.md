@@ -28,6 +28,12 @@ level_v2:
 ---
 # Get started with LINE messages {#get-started-line}
 
+>[!CONTEXTUALHELP]
+>id="acw_homepage_welcome_rn1"
+>title="LINE channel"
+>abstract="Adobe Campaign now supports the LINE channel. Create and send LINE messages using text, image, or video content, in standalone deliveries or in workflows, alongside your other channels."
+>additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html" text="See release notes"
+
 LINE is an application for free instant messaging, voice and video calls, available on all mobile devices and on PC. You can use Adobe Campaign to send LINE messages. Use LINE in standalone deliveries or in workflows, alongside your other channels.
 
 ![Example of a LINE message received on a mobile device](assets/line-message.png)

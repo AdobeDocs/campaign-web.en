@@ -21,6 +21,12 @@ topic_v2:
 # Enrichment {#enrichment}
 
 >[!CONTEXTUALHELP]
+>id="acw_homepage_welcome_rn3"
+>title="External database enrichment"
+>abstract="You can now enrich data from an external database in the Enrichment or Build audience activity."
+>additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html" text="See release notes"
+
+>[!CONTEXTUALHELP]
 >id="acw_orchestration_enrichment"
 >title="Enrichment activity"
 >abstract="The **Enrichment** activity allows you to enhance the targeted data with additional information from the database. It is commonly used in a workflow after segmentation activities."

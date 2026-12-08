@@ -26,6 +26,12 @@ topic_v2:
 ---
 # Manage the approval process {#campaign-approvals}
 
+>[!CONTEXTUALHELP]
+>id="acw_homepage_welcome_rn2"
+>title="Additional approval types"
+>abstract="You can now require budget and delivery-start approvals for Campaign deliveries, in addition to content and target approvals."
+>additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html" text="See release notes"
+
 >[!IMPORTANT]
 >
 >Approvals are only available for campaigns and deliveries created inside a campaign.
