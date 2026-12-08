@@ -62,13 +62,13 @@ Get a glimpse of the newest enhancements in Adobe Campaign Web product and docum
 >[!BEGINTABS]
 
 
->[!TAB March '26 release]
+>[!TAB September '26 release]
 
-March release is live. New features and enhancements are now available in the Campaign Web user interface. Highlights include:
+September release is live. New features and enhancements are now available in the Campaign Web user interface. Highlights include:
 
-* **Schema authoring (GA)** - Create and manage schemas directly in Campaign Web UI.
-* **Themes in Email Designer (LA)** - Apply reusable theme styles and variables to keep email content consistent with your brand.
-* **Workflow enhancements** - The **Automated delivery** and **Start** activities are now available and the **Join** now supports the OR option. You can now also add multiple branches to your workflows.
+* **LINE channel** - Create and send LINE messages using text, image, or video content, in standalone deliveries or in workflows, alongside your other channels.
+* **Additional approval types** - You can now require budget and delivery-start approvals for Campaign deliveries, in addition to content and target approvals.
+* **External database enrichment** - You can now enrich data from an external database in the **Enrichment** or **Build audience** activity.
 
 For a complete overview, check out the release notes.
 
